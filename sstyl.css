@@ -1,0 +1,39 @@
+/* External */
+
+/* selector */
+/* priority - ustuvorlik */
+/* 
+    1.id
+    2.class
+    3.html teglari
+ */
+
+/* important */
+
+#title {
+    color: aqua;
+}
+
+.title {
+    color: blue;
+}
+
+h2 {
+    color: brown;
+}
+
+.box {
+    width: 500px;
+    height: 500px;
+    background-color: burlywood;
+    font-size: 18px;
+    font-weight: 900;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 20px;
+    text-decoration-line: underline;
+    text-decoration-color: brown;
+    text-decoration-style: wavy;
+    text-transform: none;
+}
